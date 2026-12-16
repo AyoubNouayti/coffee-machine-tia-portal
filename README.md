@@ -12,18 +12,11 @@
 
 **Automatisation industrielle avec Siemens TIA Portal**
 
-![TIA Portal](https://img.shields.io/badge/Siemens-TIA_Portal-009999?style=for-the-badge&logo=siemens&logoColor=white)
-![PLC](https://img.shields.io/badge/API-Programmation-2E8B57?style=for-the-badge)
-![HMI](https://img.shields.io/badge/IHM-Supervision-E67E22?style=for-the-badge)
-![Format](https://img.shields.io/badge/Projet-.ap17-8E44AD?style=for-the-badge)
 
 </div>
 
 ---
 
-## À propos
-
-Projet d'automatisation d'une machine à café réalisé avec **Siemens TIA Portal**. Le dépôt contient le projet API/IHM prêt à être ouvert dans un environnement TIA Portal compatible.
 
 ## Aperçu du projet
 
