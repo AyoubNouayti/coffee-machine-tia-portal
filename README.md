@@ -1,4 +1,12 @@
-# Machine à café automatique
+
+<div align="center">
+
+# ☕ Machine à café automatique
+
+![TIA Portal](https://img.shields.io/badge/Siemens-TIA_Portal-009999?style=for-the-badge&logo=siemens&logoColor=white)
+![PLC](https://img.shields.io/badge/API-Programme-2E8B57?style=for-the-badge)
+![HMI](https://img.shields.io/badge/IHM-Écrans-E67E22?style=for-the-badge)
+![3D](https://img.shields.io/badge/Modèle-3D-8E44AD?style=for-the-badge)
 
 <div align="center">
 
