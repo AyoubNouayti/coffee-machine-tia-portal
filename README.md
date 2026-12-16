@@ -35,6 +35,7 @@ Il s'agit d'automatiser par un automate (PLC) une machine à café à pièces.
 3. Le café (Q0.2) et l'eau chaude (Q0.3) sont versés dans le bac de mélange.
 4. Le mélangeur (Q0.4) prépare la boisson.
 5. La vanne de sortie (Q0.5) remplit le gobelet, puis le système revient à l'état initial.
+   
 | Élément |	Adresse |
 |---|---|
 | Distributeur de gobelets	| Q0.1 |
