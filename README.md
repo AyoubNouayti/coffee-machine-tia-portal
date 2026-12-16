@@ -1,55 +1,89 @@
+# Machine à café automatique
+
 <div align="center">
 
-# ☕ Machine à café automatique
+**Automatisation industrielle avec Siemens TIA Portal**
 
 ![TIA Portal](https://img.shields.io/badge/Siemens-TIA_Portal-009999?style=for-the-badge&logo=siemens&logoColor=white)
-![PLC](https://img.shields.io/badge/API-Programme-2E8B57?style=for-the-badge)
-![HMI](https://img.shields.io/badge/IHM-Écrans-E67E22?style=for-the-badge)
-![3D](https://img.shields.io/badge/Modèle-3D-8E44AD?style=for-the-badge)
-
-*Projet d'automatisation réalisé avec Siemens TIA Portal*
+![PLC](https://img.shields.io/badge/API-Programmation-2E8B57?style=for-the-badge)
+![HMI](https://img.shields.io/badge/IHM-Supervision-E67E22?style=for-the-badge)
+![Format](https://img.shields.io/badge/Projet-.ap17-8E44AD?style=for-the-badge)
 
 </div>
 
 ---
 
-## 📖 Présentation
+## À propos
 
-Ce dépôt contient le projet de la machine à café dans une archive compressée, à extraire puis ouvrir avec une version compatible de **TIA Portal**.
+Projet d'automatisation d'une machine à café réalisé avec **Siemens TIA Portal**. Le dépôt contient le projet API/IHM prêt à être ouvert dans un environnement TIA Portal compatible.
 
-## 📂 Contenu du dépôt
+## Aperçu du projet
 
-| Fichier | Description |
+- Programmation de l'automate programmable industriel
+- Interface homme-machine pour la supervision et les commandes
+- Architecture adaptée aux séquences de préparation automatique
+- Base disponible pour la simulation et les essais hors ligne
+
+## Structure du dépôt
+
+| Élément | Rôle |
 |---|---|
-| 📦 `Automatic Coffee Machine.rar` | Projet TIA Portal (programme API, écrans IHM, modèle 3D) |
-| 📄 `README.md` | Ce fichier |
+| [`Automatic Coffee Machine.ap17`](Automatic%20Coffee%20Machine.ap17) | Fichier principal du projet TIA Portal |
+| [`AdditionalFiles/`](AdditionalFiles/) | Ressources complémentaires du projet |
+| [`System/`](System/) | Informations internes utilisées par TIA Portal |
+| [`IM/`](IM/) | Données d'interface et d'indexation |
+| [`Vci/`](Vci/) | Fichiers techniques du projet |
+| [`XRef/`](XRef/) | Références croisées du projet |
 
-## ⚙️ Prérequis
+## Prérequis
 
-- 🖥️ Siemens TIA Portal (version compatible avec le projet)
-- 🔌 Un automate Siemens pour le déploiement *(optionnel pour la simulation)*
+- **Siemens TIA Portal** avec une version compatible avec `.ap17`
+- **Système d'exploitation Windows**
+- Automate Siemens pour le déploiement sur matériel, ou un environnement de simulation
 
-## 🚀 Installation
+> [!IMPORTANT]
+> Vérifiez la version TIA Portal requise avant d'ouvrir le projet. Une version incompatible peut empêcher l'ouverture ou nécessiter une migration.
 
-1. Télécharger `Automatic Coffee Machine.rar`
-2. Extraire l'archive
-3. Ouvrir le projet dans TIA Portal
+## Installation
 
-## ▶️ Utilisation
+1. Clonez le dépôt :
 
-1. Charger le programme sur l'automate
-2. Utiliser l'IHM pour commander la machine
-3. Lancer la simulation 3D si disponible
+   ```bash
+   git clone https://github.com/AyoubNouayti/coffee-machine-tia-portal.git
+   cd coffee-machine-tia-portal
+   ```
 
-> [!NOTE]
-> La simulation permet de tester le projet sans automate physique.
+2. Lancez TIA Portal.
+3. Sélectionnez **Ouvrir un projet existant**.
+4. Ouvrez le fichier `Automatic Coffee Machine.ap17`.
+5. Attendez la fin de l'analyse et de l'ouverture du projet.
 
----
+## Utilisation
 
-<div align="center">
+1. Examinez les blocs API, les écrans IHM et les paramètres de communication.
+2. Compilez le projet avant tout déploiement.
+3. Effectuez les essais en simulation si disponible.
+4. Transférez le programme vers l'automate après vérification.
 
-👤 **Auteur : AYOUB NOUAYTI**
+## Bonnes pratiques
 
-© Projet personnel — tous droits réservés
+- Sauvegardez une copie avant toute modification
+- Documentez chaque changement dans le code et l'IHM
+- Testez les transitions, les arrêts d'urgence et les conditions d'erreur
+- N'utilisez pas le programme sur du matériel réel sans validation complète
 
-</div>
+## Dépannage
+
+| Problème | Solution |
+|---|---|
+| Le projet ne s'ouvre pas | Utilisez une version TIA Portal compatible avec le format `.ap17` |
+| Des erreurs de compilation apparaissent | Vérifiez les composants matériels, pilotes et paramètres de communication |
+| Aucun transfert possible | Contrôlez le type d'automate, l'adresse réseau et la connexion |
+
+## Auteur
+
+Créé par **Ayoub Nouayti**
+
+## Licence
+
+Projet personnel — tous droits réservés.
