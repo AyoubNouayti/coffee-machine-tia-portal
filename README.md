@@ -24,6 +24,24 @@
 - Interface homme-machine pour la supervision et les commandes
 - Architecture adaptée aux séquences de préparation automatique
 - Base disponible pour la simulation et les essais hors ligne
+## Description du cahier des charges
+<img width="1211" height="832" alt="cahier_de_charge" src="https://github.com/user-attachments/assets/45920ec6-570e-4b97-93ad-5c32ea03e666" />
+Il s'agit d'automatiser par un automate (PLC) une machine à café à pièces.
+
+## Fonctionnement :
+
+1. Le détecteur reconnaît l'insertion d'une pièce.
+2. Un gobelet est distribué (Q0.1).
+3. Le café (Q0.2) et l'eau chaude (Q0.3) sont versés dans le bac de mélange.
+4. Le mélangeur (Q0.4) prépare la boisson.
+5. La vanne de sortie (Q0.5) remplit le gobelet, puis le système revient à l'état initial.
+| Élément |	Adresse |
+|---|---|
+| Distributeur de gobelets	| Q0.1 |
+| Vanne café |	Q0.2 |
+| Vanne eau chaude |	Q0.3 |
+| Mélangeur	| Q0.4 |
+| Vanne de sortie |	Q0.5 |
 
 ## Structure du dépôt
 
