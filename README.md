@@ -102,7 +102,7 @@ Il s'agit d'automatiser par un automate (PLC) une machine à café à pièces.
 
 ## Auteur
 
-Créé par **Ayoub Nouayti**
+**Ayoub Nouayti**
 
 ## Licence
 
